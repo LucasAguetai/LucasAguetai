@@ -7,7 +7,7 @@
 *Passionate about offensive security, networks and tool development. I like understanding how systems work… and how they break.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-lucas.aguetai.fr-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lucas.aguetai.fr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-lucasaguetai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasaguetai/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aguetai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aguetai)
 [![Email](https://img.shields.io/badge/Email-lucas%40aguetai.fr-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucas@aguetai.fr)
 
 </div>
