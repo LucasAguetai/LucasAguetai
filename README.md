@@ -18,8 +18,6 @@
 
 - 🎓 Cybersecurity engineering student at **EPITA** (2024 - present), after a **BUT Informatique** at Sorbonne Paris Nord (2021 - 2024)
 - 💼 Cybersecurity engineer apprentice at **Cyber Test Systems** since October 2022
-- 🌏 Cyberdefense instructor for **Pacific Endeavor** (2023 - 2024), a multinational exercise in the Asia-Pacific region
-- 🎤 Exhibitor at **Eurosatory 2024**
 - 🇫🇷 Based in Île-de-France, France · Fluent in French & English
 
 ## 🐛 Published CVEs
