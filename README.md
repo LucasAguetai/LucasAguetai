@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/perso-loop.gif" alt="Animated avatar: a little hooded demon with horns" width="200">
+
 # Hi there, I'm Lucas Aguetaï 👋
 
 **Cybersecurity Engineering Student @ EPITA** · **Cybersecurity Engineer (Apprenticeship) @ Cyber Test Systems**
