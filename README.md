@@ -4,7 +4,7 @@
 
 **Cybersecurity Engineering Student @ EPITA** · **Cybersecurity Engineer (Apprenticeship) @ Cyber Test Systems**
 
-*Passionate about offensive security, networks and tool development — I like understanding how systems work… and how they break.*
+*Passionate about offensive security, networks and tool development. I like understanding how systems work… and how they break.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-lucas.aguetai.fr-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lucas.aguetai.fr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lucasaguetai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasaguetai/)
@@ -16,11 +16,20 @@
 
 ## 🛡️ About Me
 
-- 🎓 Cybersecurity engineering student at **EPITA** (2024 – present), after a **BUT Informatique** at Sorbonne Paris Nord (2021 – 2024)
+- 🎓 Cybersecurity engineering student at **EPITA** (2024 - present), after a **BUT Informatique** at Sorbonne Paris Nord (2021 - 2024)
 - 💼 Cybersecurity engineer apprentice at **Cyber Test Systems** since October 2022
-- 🌏 Cyberdefense instructor for **Pacific Endeavor** (2023 – 2024), a multinational exercise in the Asia-Pacific region
+- 🌏 Cyberdefense instructor for **Pacific Endeavor** (2023 - 2024), a multinational exercise in the Asia-Pacific region
 - 🎤 Exhibitor at **Eurosatory 2024**
 - 🇫🇷 Based in Île-de-France, France · Fluent in French & English
+
+## 🐛 Published CVEs
+
+Two vulnerabilities I found and reported in the **Spira Importer** plugin for Jenkins (4.0.0 and earlier). They were published in the [Jenkins security advisory of November 25, 2026](https://www.jenkins.io/security/advisory/2026-11-25/) (SECURITY-3912) and fixed in version `58.v33212b_f5b_2d1`.
+
+| CVE | Vulnerability | Severity |
+|-----|---------------|----------|
+| **CVE-2026-136843** | **Cross-Site Request Forgery**: the endpoint did not require a POST request, so a malicious page could trigger the action without an authenticated user knowing | Medium |
+| **CVE-2026-136844** | **Missing permission check**: plain Overall/Read access was enough to make Jenkins connect to attacker-controlled URLs | Medium |
 
 ## 🔐 Security Skills
 
@@ -48,7 +57,7 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| **42SH** | A complete UNIX shell built from scratch — lexer, parser, redirections | C |
+| **42SH** | A complete UNIX shell built from scratch, with its own lexer, parser and redirections | C |
 | **Kernel** | An operating system from scratch: boot, memory management, interrupts | C, Assembly |
 | [**ALOQAS**](https://github.com/LucasAguetai/ALOQAS) | Algorithmic Learning and Optimized Quantum Artificial Solutions | Python, Jupyter |
 
